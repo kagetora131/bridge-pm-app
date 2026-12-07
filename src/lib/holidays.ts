@@ -42,6 +42,7 @@ const JP_HOLIDAYS: HolidayEntry[] = [
   { date: '2027-02-11', name: '建国記念の日' },
   { date: '2027-02-23', name: '天皇誕生日' },
   { date: '2027-03-21', name: '春分の日', estimated: true },
+  { date: '2027-03-22', name: '振替休日', estimated: true },
   { date: '2027-04-29', name: '昭和の日' },
   { date: '2027-05-03', name: '憲法記念日' },
   { date: '2027-05-04', name: 'みどりの日' },
